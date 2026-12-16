@@ -21,6 +21,7 @@ The Go plugin focuses on **session tracking and monitoring**:
 - **Route Access Tracking**: Records last-accessed timestamps for each Traefik route
 - **Circuit Lifecycle Management**: Tracks when circuits become active or inactive
 - **Session Monitoring**: Monitors session usage patterns for resource management
+- **Token Revocation Check**: On inference circuits with `checktokenrevocation`, asks AppProxy whether the request's token is revoked and answers 401 if so (503 if AppProxy cannot answer)
 - **Unix Socket Communication**: Communicates with Backend.AI AppProxy via Unix domain sockets for efficient data exchange
 
 ### Combined Functionality
